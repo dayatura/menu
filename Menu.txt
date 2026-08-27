@@ -12,3 +12,7 @@ Espresso	15
 Machiato	24
 Americano	20
 Teh Tarik	15
+
+
+
+tambahkan data kalian yang tadi
